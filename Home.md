@@ -1,0 +1,40 @@
+# Welcome to the webaudiofont wiki!
+
+* WebAudioFontPlayer
+  * queueWaveTable
+  * createChannel
+  * createReverberator
+  * queueChord
+  * queueStrumUp
+  * queueStrumDown
+  * queueStrum
+  * queueSnap
+  * cancelQueue
+* envelope
+  * cancel
+* WebAudioFontLoader
+  * startLoad
+  * decodeAfterLoading
+  * waitLoad
+  * waitOrFinish
+  * decodeAfterLoading
+  * findDrum
+  * findInstrument
+* WebAudioFontChannel
+  * input
+  * output
+  * band32
+  * band64
+  * band128
+  * band512
+  * band1k
+  * band2k
+  * band4k
+  * band8k
+  * band16k
+* WebAudioFontReverberator
+  * input
+  * output
+  * dry
+  * wet
+
