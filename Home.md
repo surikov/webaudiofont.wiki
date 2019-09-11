@@ -23,18 +23,9 @@
 * WebAudioFontChannel
   * input
   * output
-  * band32
-  * band64
-  * band128
-  * band512
-  * band1k
-  * band2k
-  * band4k
-  * band8k
-  * band16k
+  * bands of equalizer
 * WebAudioFontReverberator
   * input
   * output
-  * dry
-  * wet
+  * ratio
 
