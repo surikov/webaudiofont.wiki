@@ -1,7 +1,7 @@
 # Welcome to the webaudiofont wiki!
 
 * [WebAudioFontPlayer](WebAudioFontPlayer)
-  * queueWaveTable
+  * [queueWaveTable](queueWaveTable)
   * createChannel
   * createReverberator
   * queueChord
