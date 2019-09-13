@@ -22,7 +22,7 @@
 5. [WebAudioFontChannel](5.-WebAudioFontChannel)
    1. [input](5.1.-input)
    2. [output](5.2.-output)
-   3. [bands of equalizer](5.3.-bands-of-equalizer])
+   3. [bands of equalizer](5.3.-bands-of-equalizer)
 6. [WebAudioFontReverberator](6.-WebAudioFontReverberator)
    1. [input](6.1.-input)
    2. [output](6.2.-output)
