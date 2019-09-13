@@ -1,5 +1,4 @@
-# Welcome to the webaudiofont wiki!
-
+* Intro
 * [WebAudioFontPlayer](WebAudioFontPlayer)
   * [queueWaveTable](queueWaveTable)
   * createChannel
