@@ -1,6 +1,6 @@
-1. Intro
-2. [WebAudioFontPlayer](WebAudioFontPlayer)
-   1. [queueWaveTable](queueWaveTable)
+1. [Intro](1.-Intro)
+2. [WebAudioFontPlayer](2.-WebAudioFontPlayer)
+   1. [queueWaveTable](2.1.-queueWaveTable)
    2. createChannel
    3. createReverberator
    4. queueChord
