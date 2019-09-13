@@ -6,7 +6,6 @@
    4. [queueChord](2.4.-queueChord)
    5. [queueStrumUp](2.5.-queueStrumUp)
    6. [queueStrumDown](2.6.-queueStrumDown)
-   7. [queueStrum](2.7.-queueStrum)
    8. [queueSnap](2.8.-queueSnap)
    9. [cancelQueue](2.9.-cancelQueue)
 3. [envelope](3.envelope)
