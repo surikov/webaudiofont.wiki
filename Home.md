@@ -1,30 +1,30 @@
 1. Intro
 2. [WebAudioFontPlayer](WebAudioFontPlayer)
-  1. [queueWaveTable](queueWaveTable)
-  * createChannel
-  * createReverberator
-  * queueChord
-  * queueStrumUp
-  * queueStrumDown
-  * queueStrum
-  * queueSnap
-  * cancelQueue
-* envelope
-  * cancel
-* WebAudioFontLoader
-  * startLoad
-  * decodeAfterLoading
-  * waitLoad
-  * waitOrFinish
-  * decodeAfterLoading
-  * findDrum
-  * findInstrument
-* WebAudioFontChannel
-  * input
-  * output
-  * bands of equalizer
-* WebAudioFontReverberator
-  * input
-  * output
-  * ratio
+   1. [queueWaveTable](queueWaveTable)
+   2. createChannel
+   3. createReverberator
+   4. queueChord
+   5. queueStrumUp
+   6. queueStrumDown
+   7. queueStrum
+   8. queueSnap
+   9. cancelQueue
+3. envelope
+   1. cancel
+4. WebAudioFontLoader
+   1. startLoad
+   2. decodeAfterLoading
+   3. waitLoad
+   4. waitOrFinish
+   5. decodeAfterLoading
+   6. findDrum
+   7. findInstrument
+5. WebAudioFontChannel
+   1. input
+   2. output
+   3. bands of equalizer
+6. WebAudioFontReverberator
+   1. input
+   2. output
+   3. ratio
 
