@@ -15,7 +15,6 @@
    2. [decodeAfterLoading](4.2.-decodeAfterLoading)
    3. [waitLoad](4.3.-waitLoad)
    4. [waitOrFinish](4.4.-waitOrFinish)
-   5. [decodeAfterLoading](4.5.-decodeAfterLoading)
    6. [findDrum](4.6.-findDrum)
    7. [findInstrument](4.7.-findInstrument)
 5. [WebAudioFontChannel](5.-WebAudioFontChannel)
