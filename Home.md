@@ -21,8 +21,6 @@
    9. [InstrumentInfo](4.9.-instrumentInfo)
    10. [instrumentKeys](4.10.-instrumentKeys)
    11. [drumKeys](4.11.-drumKeys)
-   12. [drumTitles](4.11.-drumTitles)
-   13. [instrumentTitles](4.11.-instrumentTitles)
 5. [WebAudioFontChannel](5.-WebAudioFontChannel)
    1. [input](5.1.-input)
    2. [output](5.2.-output)
