@@ -8,7 +8,7 @@
    6. [queueStrumDown](2.6.-queueStrumDown)
    8. [queueSnap](2.8.-queueSnap)
    9. [cancelQueue](2.9.-cancelQueue)
-3. [envelope](3.envelope)
+3. [envelope](3.-envelope)
    1. [cancel](3.1.-cancel)
 4. [WebAudioFontLoader](4.-WebAudioFontLoader)
    1. [startLoad](4.1.-startLoad)
