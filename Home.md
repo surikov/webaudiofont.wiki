@@ -17,6 +17,8 @@
    4. [waitOrFinish](4.4.-waitOrFinish)
    6. [findDrum](4.6.-findDrum)
    7. [findInstrument](4.7.-findInstrument)
+   8. [drumInfo](4.8.-drumInfo)
+   9. [InstrumentInfo](4.9.-instrumentInfo)
 5. [WebAudioFontChannel](5.-WebAudioFontChannel)
    1. [input](5.1.-input)
    2. [output](5.2.-output)
