@@ -29,4 +29,4 @@
    1. [input](6.1.-input)
    2. [output](6.2.-output)
    3. [ratio](6.3.-ratio)
-
+7. [WebAudioFontTicker](7.-WebAudioFontTicker)
